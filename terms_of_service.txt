@@ -1,0 +1,52 @@
+TERMS OF SERVICE – DISCORD MUSIC BOT
+
+Last Updated: December 26, 2026
+
+Welcome to our Discord Music Bot! By inviting or using this bot, you agree to the following Terms of Service.
+
+1. Acceptance of Terms
+
+By using this bot, you agree to follow these terms and Discord's Terms of Service and Community Guidelines.
+
+2. Music Commands
+Users must use music commands responsibly.
+Do not spam music commands.
+Do not abuse or exploit bot features.
+Server administrators may restrict music commands.
+The bot may experience downtime or interruptions.
+3. User Responsibilities
+Respect other members.
+Do not use the bot for harassment or disruption.
+Do not attempt to exploit, damage, or interfere with the bot.
+Follow Discord's rules and applicable laws.
+4. Music and Copyright
+
+Users are responsible for ensuring that their use of music complies with applicable copyright laws and platform rules. The bot does not grant users ownership or licenses to third-party music.
+
+5. Availability
+
+We do not guarantee uninterrupted service. Features, commands, and availability may change without prior notice.
+
+6. Data and Privacy
+
+The bot may process basic Discord information and command interactions necessary to provide its services. We will not intentionally collect unnecessary personal information. Any stored data will be handled according to our Privacy Policy.
+
+7. Restrictions and Termination
+
+We reserve the right to restrict or terminate access to the bot for users or servers that violate these terms or abuse the service.
+
+8. Changes to Terms
+
+We may update these Terms of Service at any time. Continued use of the bot after updates means you accept the revised terms.
+
+9. Contact
+
+For questions, support, or concerns, contact:
+
+Bot Owner: [Your Discord Username] Support Server: [Your Discord Server Invite]
+
+10. Agreement
+
+By using this Discord Music Bot, you acknowledge that you have read and agreed to these Terms of Service.
+
+Thank you for using our Music Bot! 🎵
